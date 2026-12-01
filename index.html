@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Oasis Digital (demo)</title>
+    <script type="module" crossorigin src="./assets/index-BVbU0_zs.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-DCLbzSNQ.css">
+  </head>
+  <body><div style="background:#fdf3d7;color:#6b4e00;font:13px system-ui,sans-serif;padding:6px 16px;text-align:center;border-bottom:1px solid #ecd9a0">
+        <b>Versión de demostración</b>: datos de ejemplo, sin API ni estaciones; los cambios no se guardan.
+        Los datos de acceso ya vienen puestos: solo pulsa <b>Entrar</b> (cambia el correo por <i>tecnico@</i>, <i>fiscalizador@</i> o <i>autoridad@</i> para ver otros roles).
+      </div><script>(() => {
+  const valores = { username: 'admin@oasis.local', 'current-password': 'demo' };
+  const setter = Object.getOwnPropertyDescriptor(HTMLInputElement.prototype, 'value').set;
+  new MutationObserver(() => {
+    for (const [tipo, valor] of Object.entries(valores)) {
+      const campo = document.querySelector('input[autocomplete="' + tipo + '"]');
+      if (campo && !campo.value && !campo.dataset.demo) {
+        campo.dataset.demo = '1';
+        setter.call(campo, valor);
+        campo.dispatchEvent(new Event('input', { bubbles: true }));
+      }
+    }
+  }).observe(document.documentElement, { childList: true, subtree: true });
+})()</script>
+    <div id="root"></div>
+  </body>
+</html>
