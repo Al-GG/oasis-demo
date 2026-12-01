@@ -4,7 +4,7 @@ Prototipo navegable de **Oasis Digital**, un sistema de monitoreo de humedales: 
 envían mediciones (pH, temperatura, oxígeno disuelto y nivel del agua), el sistema las guarda, las compara
 con umbrales y genera alertas cuando un valor sale de la zona segura.
 
-**👉 Ver la demo: https://<tu-usuario>.github.io/oasis-demo/**
+**👉 Ver la demo: https://Al-GG.github.io/oasis-demo/**
 
 > Esta es una **versión de demostración**: solo la interfaz, con datos de ejemplo fijos.
 > No está conectada a la API, a la base de datos ni a estaciones reales, y los cambios no se guardan.
